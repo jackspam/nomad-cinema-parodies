@@ -17,64 +17,92 @@ p.sub { color: #9ca3af; margin: 0 0 24px; line-height: 1.5; }
 .card h2, .card h3 { margin: 0; font-size: 17px; color: #f9fafb; }
 .badge { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; background: #1f2937; color: #93c5fd; width: fit-content; }
 .badge.done { background: #064e3b; color: #6ee7b7; }
-.badge.wait { background: #78350f; color: #fde68a; }
 .meta { font-size: 13px; color: #9ca3af; line-height: 1.5; }
 video, img { width: 100%; border-radius: 8px; background: #000; display: block; }
-.notice { background: #1e2433; border: 1px solid #3b4764; border-radius: 12px; padding: 16px 20px; margin-bottom: 24px; line-height: 1.55; font-size: 14px; color: #dbeafe; }
 .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; }
 a.btn { display: inline-block; text-align: center; padding: 9px 14px; border-radius: 8px; background: #2563eb; color: #fff; text-decoration: none; font-weight: 600; font-size: 13px; }
+a.btn.yt4k { background: #059669; color: #fff; }
 a.btn.sec { background: #1f2937; color: #e5e7eb; border: 1px solid #374151; }
+a.btn:hover { opacity: 0.9; text-decoration: none; }
   </style>
 </head>
 <body>
   <p><a href="../index.html">← Back to Studio Hub</a> · <a href="10_damons_last_chance_ep04.html">View Ep 4 v1 Master</a></p>
-  <span class="badge wait">Keyframes Ready · Video Render Queued (Colab GPU Capacity)</span>
-  <h1 style="margin-top:8px;">Damon's Last Chance — Ep 4 v2 Proof Test Lookbook</h1>
-  <p class="sub">Complete visual overhaul built directly from real daytime Kensington Ave YouTube handheld footage: off-axis 28mm–35mm street framing, dirty two-person over-the-shoulder (OTS) conversation blocking, natural overcast highlight/shadow contrast, and single-frame full-motion rendering (no first-frame/last-frame warping and no frozen talking-head backgrounds).</p>
+  <span class="badge done">1080p Proof Reel Ready · Single-Frame Full-Motion LTX-2.5</span>
+  <h1 style="margin-top:8px;">Damon's Last Chance — Ep 4 v2 Proof Test (3-Shot Overhaul)</h1>
+  <p class="sub">Rebuilt from real daytime Kensington Ave YouTube handheld footage: off-axis 28mm–35mm street framing, dirty two-person over-the-shoulder (OTS) conversation blocking, natural overcast highlight/shadow contrast, live street traffic &amp; cyclist parallax, and single-start-frame full-motion rendering (zero first-frame/last-frame warping and zero frozen talking-head backgrounds). Existing Episode 4 dialogue audio preserved cleanly at -14 LUFS.</p>
 
-  <div class="notice">
-    <strong>Render Status:</strong> All 4 starting keyframes and 3 real YouTube handheld reference frames are locked and uploaded below. Video generation of the 4 test clips is queued while Google Colab GPU capacity clears (returning 503 Service Unavailable across G4/H100/A100/L4 right now). Once capacity frees up or an alternative GPU runs, the video players will update directly on this page.
+  <video controls playsinline src="../films/ep04_v2_proof_reel.mp4" style="max-width:860px;margin:12px 0 12px;"></video>
+  <div class="actions" style="margin:0 0 28px;">
+    <a class="btn yt4k" href="../films/ep04_v2_proof_reel.mp4" download="ep04_v2_proof_reel.mp4">Download Full 32s Proof Reel (1080p MP4)</a>
+    <a class="btn sec" href="../films/ep04_v2_test_01_cold_open.mp4" download="ep04_v2_test_01_cold_open.mp4">Download Clip 1: Cold Open</a>
+    <a class="btn sec" href="../films/ep04_v2_test_02_walk_up.mp4" download="ep04_v2_test_02_walk_up.mp4">Download Clip 2: Walk-Up</a>
+    <a class="btn sec" href="../films/ep04_v2_test_03_ots_exchange.mp4" download="ep04_v2_test_03_ots_exchange.mp4">Download Clip 3: OTS Exchange</a>
   </div>
 
-  <h2>1. Four New 16:9 Handheld &amp; Over-the-Shoulder Starting Frames</h2>
-  <p class="sub">Matched to the exact diagonal SEPTA El viaduct geography, overcast consumer-camera exposure, and wet Kensington concrete—keeping Damon and Skeeter in shared space.</p>
+  <h2>1. Individual Rendered Test Shots (1080p Full Motion + SyncNet QA)</h2>
+  <p class="sub">Each beat rendered individually with a single starting frame via LTX-2.5 Dev audio-conditioned full-motion video—no frozen background plates and no start-to-end keyframe morphing.</p>
   <div class="grid">
     <div class="card">
-      <span class="badge done">Shot 1 · Cold Open (28mm Off-Axis Handheld)</span>
-      <img src="../refs/ep04_v2_test/t1_cold_open.jpg" alt="Shot 1 Cold Open" />
-      <h3>T1. Candid Handheld Cold Open ("Let's go talk to him")</h3>
-      <div class="meta"><b>Fixes applied:</b> Tight candid off-axis 28mm vlog framing instead of dead-center symmetry; normal athletic torso proportions; angled El tracks off-left; white commercial van &amp; tiny crouching Skeeter in natural shallow depth of field behind Damon.</div>
+      <span class="badge done">Clip 1 · Cold Open (SyncNet PASS · LSE-C 7.10 · +0f)</span>
+      <video controls playsinline src="../films/ep04_v2_test_01_cold_open.mp4"></video>
+      <h3>1. Candid 28mm Cold Open ("Let's go talk to him")</h3>
+      <div class="meta">Off-axis candid vlog framing with normal proportions, living passing cars &amp; cyclist behind Damon, crouching Skeeter prying the van, and +0-frame locked lip-sync.</div>
+      <div class="actions">
+        <a class="btn" href="../films/ep04_v2_test_01_cold_open.mp4" download="ep04_v2_test_01_cold_open.mp4">Download 1080p MP4</a>
+      </div>
     </div>
     <div class="card">
-      <span class="badge done">Shot 2 · Follow Walk-Up (Single-Frame I2V)</span>
-      <img src="../refs/ep04_v2_test/t2_walk_up.jpg" alt="Shot 2 Walk Up" />
-      <h3>T2. Natural Follow-Cam Walk-Up (No End-Frame Morphing)</h3>
-      <div class="meta"><b>Fixes applied:</b> Built for single-start-frame image-to-video motion so Damon strides naturally toward the open van with true 3D camera parallax—eliminating the first-frame/last-frame rubber stretching and van warping.</div>
+      <span class="badge done">Clip 2 · Walk-Up (Single-Frame Motion · Zero Warping)</span>
+      <video controls playsinline src="../films/ep04_v2_test_02_walk_up.mp4"></video>
+      <h3>2. Natural Follow-Cam Walk-Up</h3>
+      <div class="meta">Single-start-frame image-to-video stride: zero rubber-band stretching on Damon's torso/arms, rock-solid stationary cargo van geometry, natural 3D camera parallax, concrete footsteps &amp; crowbar foley.</div>
+      <div class="actions">
+        <a class="btn" href="../films/ep04_v2_test_02_walk_up.mp4" download="ep04_v2_test_02_walk_up.mp4">Download 1080p MP4</a>
+      </div>
     </div>
     <div class="card">
-      <span class="badge done">Shot 3A · OTS onto Damon (35mm Reverse Angle)</span>
-      <img src="../refs/ep04_v2_test/t3a_ots_damon.jpg" alt="Shot 3A OTS Damon" />
-      <h3>T3a. Dirty Over-the-Shoulder on Damon ("What saved me? Aquabike.")</h3>
-      <div class="meta"><b>Fixes applied:</b> Replaces flat solo mugshots with true two-person OTS blocking—Skeeter's out-of-focus beanie and olive shoulder anchor the right foreground while Damon speaks earnestly toward him along the reverse sidewalk angle.</div>
-    </div>
-    <div class="card">
-      <span class="badge done">Shot 3B · OTS onto Skeeter (35mm Matching Reverse)</span>
-      <img src="../refs/ep04_v2_test/t3b_ots_skeeter.jpg" alt="Shot 3B OTS Skeeter" />
-      <h3>T3b. Matching Reverse OTS on Skeeter ("Like a Jet Ski?!")</h3>
-      <div class="meta"><b>Fixes applied:</b> Shot past Damon's out-of-focus Team USA shoulder in the left foreground straight onto gaunt, trembling Skeeter by the open rear doors and blue milk crates of the parked cargo van.</div>
+      <span class="badge done">Clip 3 · OTS Exchange (Damon -1f / Skeeter +0f · PASS)</span>
+      <video controls playsinline src="../films/ep04_v2_test_03_ots_exchange.mp4"></video>
+      <h3>3. Over-the-Shoulder Aquabike Exchange</h3>
+      <div class="meta">Reverse 35mm OTS angles keeping Damon and Skeeter in the same street space—Damon gestures calmly (LSE-C 7.31, -1f) before cutting past Damon's shoulder to twitchy, incredulous Skeeter by the open van doors (LSE-C 7.44, +0f).</div>
+      <div class="actions">
+        <a class="btn" href="../films/ep04_v2_test_03_ots_exchange.mp4" download="ep04_v2_test_03_ots_exchange.mp4">Download 1080p MP4</a>
+      </div>
     </div>
   </div>
 
-  <h2>2. Real YouTube Handheld Reference Frames (Kensington Ave, Philadelphia)</h2>
-  <p class="sub">Real daytime handheld Kensington street frames pulled to lock wide diagonal El-train framing, bright overcast sky exposure, deep under-track shadows, and unpolished documentary grit.</p>
+  <h2>2. Starting Keyframes Locked to YouTube References</h2>
+  <p class="sub">All 4 exact 16:9 starting frames generated from real Kensington Ave street footage, keeping consistent street geography and consumer-camera contrast.</p>
+  <div class="ref-grid">
+    <div class="card">
+      <img src="../refs/ep04_v2_test/t1_cold_open.jpg" alt="Keyframe 1 Cold Open" />
+      <div class="meta"><b>T1 Cold Open:</b> Off-axis 28mm candid framing under diagonal SEPTA El viaduct.</div>
+    </div>
+    <div class="card">
+      <img src="../refs/ep04_v2_test/t2_walk_up.jpg" alt="Keyframe 2 Walk Up" />
+      <div class="meta"><b>T2 Walk-Up:</b> Clean single-start follow angle behind Damon toward open van.</div>
+    </div>
+    <div class="card">
+      <img src="../refs/ep04_v2_test/t3a_ots_damon.jpg" alt="Keyframe 3A OTS Damon" />
+      <div class="meta"><b>T3a OTS Damon:</b> Reverse sidewalk angle over Skeeter's out-of-focus beanie &amp; olive shoulder.</div>
+    </div>
+    <div class="card">
+      <img src="../refs/ep04_v2_test/t3b_ots_skeeter.jpg" alt="Keyframe 3B OTS Skeeter" />
+      <div class="meta"><b>T3b OTS Skeeter:</b> Matching angle over Damon's Team USA shoulder onto gaunt Skeeter by the crates.</div>
+    </div>
+  </div>
+
+  <h2>3. Real YouTube Handheld Reference Frames (Kensington Ave, Philadelphia)</h2>
+  <p class="sub">Daytime handheld YouTube Kensington street captures used to calibrate lens geometry, overcast highlights, shadows under the El tracks, and imperfect documentary framing.</p>
   <div class="ref-grid">
     <div class="card">
       <img src="../refs/ep04_v2_test/yt_ref_01.jpg" alt="YouTube Kensington Ref 1" />
-      <div class="meta"><b>YT Ref 01:</b> Diagonal teal El overhang left, shuttered storefronts right, blown overcast sky contrast, wet cracked sidewalk.</div>
+      <div class="meta"><b>YT Ref 01:</b> Diagonal teal El overhang left, shuttered storefronts right, bright overcast sky contrast, wet cracked sidewalk.</div>
     </div>
     <div class="card">
       <img src="../refs/ep04_v2_test/yt_ref_03.jpg" alt="YouTube Kensington Ref 3" />
-      <div class="meta"><b>YT Ref 03:</b> Street-level human eye-line, teal viaduct pillar &amp; Cricket storefront signage, real handheld consumer sharpness.</div>
+      <div class="meta"><b>YT Ref 03:</b> Street-level human eye-line, teal viaduct pillar &amp; Cricket signage, consumer handheld optics.</div>
     </div>
     <div class="card">
       <img src="../refs/ep04_v2_test/yt_ref_07.jpg" alt="YouTube Kensington Ref 7" />
