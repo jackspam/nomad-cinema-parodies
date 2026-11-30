@@ -346,6 +346,32 @@ FILMS = [
             {"shot": "M23_D09 — Damon Closing Line (Cam-A Alone, 5.3s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "'Dragging 400 pounds in low gear. Terrible rolling resistance.'", "revisions": "LTX-2.5 Dev | In-Cut SyncNet PASS: LSE-C 5.95, LSE-D 8.17, off +0f (4820/4820 frames intact)"},
         ],
     },
+    {
+        "slug": "12_damons_last_chance_ep06",
+        "num": "12",
+        "title": "Damon's Last Chance — Ep 6: Consultation",
+        "subtitle": "16:9 East Fremont Night Documentary · Las Vegas, NV · Starring Damon & Darlene",
+        "status": "4K & 1080p Ready",
+        "status_cls": "done",
+        "mp4": "films/12_damons_last_chance_ep06_1080p.mp4",
+        "youtube_4k_url": "https://github.com/jackspam/nomad-cinema-parodies/releases/download/dlc-ep06/Damons_Last_Chance_Ep06_Consultation_4K.mp4",
+        "prep_time": "16 Locked Night OTS & Multi-Guide Keyframes + 4K Optical-Flow Handheld Motion Transfer + Continuous East Fremont Night Ambience (-13.7 LUFS)",
+        "render_time": "30/30 LTX-2.5 Dev Render (20/20 In-Cut SyncNet PASS · 19/20 at +0f · Hostile Documentary QA Re-Check PASS)",
+        "audit": [
+            {"shot": "M01a_D01a1 — Damon Cold Open (Cam-A Left, 4.0s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "10:15 PM on East Fremont as a sedan rolls off from Darlene under the motel VACANCY neon.", "revisions": "LTX-2.5 Dev | In-Cut SyncNet PASS: LSE-C 7.16, LSE-D 9.05, off +0f"},
+            {"shot": "M01b_ACT_turn & M02_ACT_walk — Unbroken Turn & Approach (8.8s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon pivots smoothly onto the wet asphalt with crisp USA jersey back and walks up to Darlene while off-camera VO plays cleanly after facing away.", "revisions": "LTX-2.5 Dev | Zero freeze frames; Hostile Re-Check PASS"},
+            {"shot": "M03a/M20/M03b — Darlene Confrontation & Deadpan Damon Bridge", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Darlene accuses Damon of scaring off her fare with a Vice camera rig; silent closed-mouth Damon reaction bridge.", "revisions": "LTX-2.5 Dev | M03a LSE-C 5.48 off +0f · M03b LSE-C 7.95 off +0f"},
+            {"shot": "M04_D02 & M05_R02 — 49 Subscribers & Lens Threat", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon clarifies his 49 subscribers; Darlene tells him to get the lens out of her face.", "revisions": "LTX-2.5 Dev | M04 LSE-C 7.22 off +0f · M05 LSE-C 7.26 off -1f"},
+            {"shot": "M06_D03 & M07_R03 — Calf Cramps & Heel Mechanics", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon asks about calf lockups in four-inch heels; Darlene asks what weird trick he is pitching.", "revisions": "LTX-2.5 Dev | M06 LSE-C 6.21 off +0f · M07 LSE-C 8.75 off +0f"},
+            {"shot": "M08a/M21/M08b — Re-Entry Lawyer & Clark County Warrants", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon introduces himself as a re-entry lawyer who clears open Clark County warrants on Mondays.", "revisions": "LTX-2.5 Dev | M08a LSE-C 7.14 off +0f · M08b LSE-C 7.90 off +0f"},
+            {"shot": "M09a/M22/M09b/M23/M09c — Failure-to-Appear & Suit Objection", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Darlene lists two North Vegas FTA warrants before demanding what a bicycle suit has to do with court.", "revisions": "LTX-2.5 Dev | M09a/b/c In-Cut SyncNet PASS: LSE-C 6.02/7.46/7.15, all off +0f"},
+            {"shot": "M10a/M24/M10b — Aquabike Pitch on Fremont", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon pitches open-water swim + bike leg with zero ankle or knee impact while Darlene stares deadpan.", "revisions": "LTX-2.5 Dev | M10a LSE-C 6.59 off +0f · M10b LSE-C 7.68 off +0f"},
+            {"shot": "M11a/M12_ACT_jostle/M11b — Lens Lunge & Twenty-Dollar Fee", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Darlene lunges toward the camera (muffled mic bump foley) and demands $20 for wasting her time.", "revisions": "LTX-2.5 Dev | M11a LSE-C 8.76 off +0f · M11b LSE-C 7.19 off +0f · Mic-Bump Foley PASS"},
+            {"shot": "M13a/M25/M13b — $20 Bill & Laminated Card Offer", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon hands over $20 and his card with Monday Justice Court & Tuesday 5:30 AM Masters swim times; continuous prop hand-off across closed-mouth OTS.", "revisions": "LTX-2.5 Dev | M13a LSE-C 7.85 off +0f · M13b LSE-C 6.67 off +0f"},
+            {"shot": "M14_R06 & M15_ACT_exit — Darlene Departs Down Empty Motel Sidewalk", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "'I can't tell if you're crazy or just really bad at Vegas.' Darlene walks away down the empty neon sidewalk with synchronized heel clicks.", "revisions": "LTX-2.5 Dev | M14 LSE-C 7.60 off +0f · Empty Curb Continuity PASS"},
+            {"shot": "M16_D07 — Damon Closing Line (Cam-A Alone, 4.0s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "'She charged me for the consultation. Honestly, fair.' Continuous seamless neon street bed throughout.", "revisions": "LTX-2.5 Dev | In-Cut SyncNet PASS: LSE-C 6.57, LSE-D 8.48, off +0f"},
+        ],
+    },
 ]
 
 CSS = """
