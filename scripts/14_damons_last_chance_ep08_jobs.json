@@ -3,46 +3,65 @@
     "shot_id": "M01a_D01a1",
     "batch": 1,
     "out_prefix": "ep8_v4_M01a_D01a1",
-    "start_image": "k01_cold_open.png",
+    "start_image": "k01_cold_open_v6.png",
     "guides": [],
-    "s1_img_strength": 0.72,
+    "s1_img_strength": 0.78,
     "audio": "vo/D01a1_48k.wav",
     "silent_on_camera": false,
     "ltx_length": 145,
     "speaker_side": "left",
-    "seed": 8801,
-    "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 35mm f/1.8 4:50 a.m. foggy Port of Newark dockside documentary shot with natural subtle operator breathing. Bald deadpan Damon on left in dark glasses and retro USA jersey stays firmly anchored in left foreground speaking cleanly from frame one; foggy pier, open white copper-wire van and Sal in waders behind right.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, panning away, Damon leaving frame, smiling"
+    "seed": 9201,
+    "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame zero speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 35mm f/1.8 4:50 a.m. foggy Port of Newark dockside documentary shot. Deadpan Damon chest-up foreground left stays planted speaking cleanly from frame zero. Forty-five feet back in misty soft focus, tiny Sal in olive waders stays bent away inside the open white cargo van tugging heavy copper wire spools, completely oblivious.",
+    "negative_prompt": "vibrating, jittering, shivering, zoom-in, push-in, camera creeping closer, Sal staring at Damon, Sal standing idle close behind Damon, Damon leaving frame, closed mouth at start, smiling",
+    "force": true
   },
   {
     "shot_id": "M02_ACT_observe",
     "batch": 1,
     "out_prefix": "ep8_v4_M02_ACT_observe",
-    "start_image": "k02_observe.png",
+    "start_image": "k02_observe_v6.png",
     "guides": [],
-    "s1_img_strength": 0.78,
+    "s1_img_strength": 0.8,
     "audio": null,
     "silent_on_camera": true,
-    "ltx_length": 121,
+    "ltx_length": 97,
     "speaker_side": "center",
-    "seed": 8802,
-    "ltx_prompt": "Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Solo Sal stands by open white copper-wire van right in olive rubber waders holding bolt cutters, shifting weight and looking warily down the misty dock alley with closed lips. Fog drifts past pilings.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, talking, open mouth, Damon appearing, smiling"
+    "seed": 9202,
+    "ltx_prompt": "Telephoto 85mm candid foggy dawn Port of Newark dock B-roll with ZERO Damon in frame. Solo Sal in olive chest waders leans slightly at the open rear doors of the white cargo van gripping heavy copper wire coils and red 30-inch bolt cutters, looking down intently at the copper cable with lips firmly shut, totally unaware of any camera.",
+    "negative_prompt": "vibrating, jittering, shivering, Damon appearing, standing idle staring forward, walking toward camera, open mouth, talking, smiling, zoom-in",
+    "force": true
   },
   {
     "shot_id": "M01b_ACT_follow",
     "batch": 1,
     "out_prefix": "ep8_v4_M01b_ACT_follow",
-    "start_image": "k03_follow.png",
+    "start_image": "k03a_approach_start_v6.png",
     "guides": [],
-    "s1_img_strength": 0.78,
+    "s1_img_strength": 0.76,
     "audio": null,
     "silent_on_camera": true,
-    "ltx_length": 169,
+    "ltx_length": 81,
     "speaker_side": "center",
-    "seed": 8803,
-    "ltx_prompt": "Smooth DJI gimbal 35mm dawn harbor tracking shot walking calmly behind Damon's left USA shoulder across wet dock concrete directly toward Sal by the open white copper-wire van on screen-right.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, sliding feet, moonwalking, teleporting"
+    "seed": 9213,
+    "ltx_prompt": "Smooth DJI gimbal 35mm waist-up foggy dawn Port of Newark tracking shot framed strictly from Damon's hips up with zero Damon feet visible. Tracks calmly behind Damon's navy USA shoulder walking three steady forward strides along the wet concrete dock toward the open white copper-wire van and Sal ahead.",
+    "negative_prompt": "Damon feet, shoes, hovering, floating, gliding, walking past Sal, open mouth, talking, vibrating, jittering, shivering, snap cut, subtitles",
+    "force": true
+  },
+  {
+    "shot_id": "M01c_ACT_arrive",
+    "batch": 1,
+    "out_prefix": "ep8_v4_M01c_ACT_arrive",
+    "start_image": "k03b_arrive_start_v6.png",
+    "guides": [],
+    "s1_img_strength": 0.74,
+    "audio": null,
+    "silent_on_camera": true,
+    "ltx_length": 81,
+    "speaker_side": "center",
+    "seed": 9214,
+    "force": true,
+    "ltx_prompt": "Active handheld Sony ZV-E1 50mm foggy dawn documentary OTS with natural subtle operator breathing behind Damon's blurred head and USA shoulder screen-left (NO feet in frame). Damon settles to a calm stop facing Sal five feet away by the white copper-wire van while gruff Sal shifts weight defensively, squints suspiciously, and grips red bolt cutters low with lips firmly pressed shut.",
+    "negative_prompt": "walking past Sal, Damon overshooting, Damon continuing past van, feet, shoes, hovering, open mouth, talking, smiling, vibrating, jittering, shivering, tripod static freeze, frozen dead background, frozen statue, walking past"
   },
   {
     "shot_id": "M03a_S01a",
@@ -57,7 +76,8 @@
     "speaker_side": "right",
     "seed": 8804,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Damon's blurred head left. Grumpy Sal on right glares suspiciously barking angrily from frame one with crisp jaw articulation, copper-wire van blurred left.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M20_REACT_damon_01",
@@ -72,7 +92,8 @@
     "speaker_side": "left",
     "seed": 8805,
     "ltx_prompt": "Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Sal's blurred graying hair right. Deadpan Damon keeps lips sealed shut with zero teeth showing, blinking calmly once.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, open mouth, talking, visible teeth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, open mouth, talking, visible teeth, smiling",
+    "force": false
   },
   {
     "shot_id": "M03b_S01b",
@@ -87,7 +108,8 @@
     "speaker_side": "right",
     "seed": 8806,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Sal squints angrily toward camera speaking crisply from frame one.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M04_D02",
@@ -102,7 +124,8 @@
     "speaker_side": "left",
     "seed": 8807,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Sal's blurred shoulder right. Calm unsmiling Damon replies steadily from frame one against misty pier pilings.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M05_S02",
@@ -117,7 +140,8 @@
     "speaker_side": "right",
     "seed": 8808,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Angry Sal barks tensely from frame one in chest waders and gold chain.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M06_D03",
@@ -132,7 +156,8 @@
     "speaker_side": "left",
     "seed": 8810,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Sal's blurred shoulder right. Earnest deadpan Damon speaks cleanly right from frame one.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M07_S03",
@@ -147,7 +172,8 @@
     "speaker_side": "right",
     "seed": 8811,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Incredulously irritated Sal scoffs loudly speaking crisply from frame one.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M08_D04",
@@ -162,7 +188,8 @@
     "speaker_side": "left",
     "seed": 8812,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Sal's blurred shoulder right. Deadpan Damon nods once seriously speaking clearly from frame one.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M09_S04",
@@ -178,7 +205,7 @@
     "seed": 8854,
     "ltx_prompt": "Strictly locked static handheld position at exact OTS framing, fixed camera distance, zero zoom, zero push-in, zero pan. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot anchored behind Damon's blurred navy USA shoulder screen-left. Incredulous tired Sal squints naturally speaking conversationally from frame one with crisp realistic lip and jaw articulation.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling, bulging eyes, staring wide eyes",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M10a_D05a",
@@ -193,7 +220,8 @@
     "speaker_side": "left",
     "seed": 8816,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Sal's blurred shoulder right. Deadpan Damon pitches twelve hundred meters in Newark Bay crisply from frame one.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M21_REACT_sal_01",
@@ -208,7 +236,8 @@
     "speaker_side": "right",
     "seed": 8817,
     "ltx_prompt": "Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Silent baffled reaction: Sal keeps lips tight shut staring in slow Newark-dock disbelief.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, open mouth, talking, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, open mouth, talking, smiling",
+    "force": false
   },
   {
     "shot_id": "M10b_D05b",
@@ -223,7 +252,8 @@
     "speaker_side": "left",
     "seed": 8818,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Sal's blurred shoulder right. Deadpan Damon speaks cleanly from frame one pitching zero concrete running.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M11_S05",
@@ -239,7 +269,7 @@
     "seed": 8859,
     "ltx_prompt": "Strictly locked static handheld position at exact OTS framing, fixed camera distance, zero zoom, zero push-in. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot anchored behind Damon's blurred shoulder left. Exhausted bewildered Sal shakes his head subtly speaking crisply from frame one, steady posture with zero lunge.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling, sudden lunge, erratic jerking",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M13a_D06a1",
@@ -254,7 +284,8 @@
     "speaker_side": "left",
     "seed": 8820,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Sal's blurred shoulder right. Deadpan Damon holds up crisp white 'DAMON / ATTORNEY AT LAW' card and torn red STRAWBERRY ENERGY GEL pouch while speaking clearly from frame one.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling, Damon Vance, dropping card"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling, Damon Vance, dropping card",
+    "force": false
   },
   {
     "shot_id": "M13a_D06a2",
@@ -270,7 +301,7 @@
     "seed": 8891,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Zero smiling, neutral deadpan unsmiling expression. Opens mouth clearly from frame one speaking aloud with crisp active jaw and lip articulation: 'Superior Court Monday nine a.m., and tear this strawberry gel fifteen minutes before arraignment.' Over Sal's blurred shoulder right. Deadpan Damon keeps both hands still holding his crisp white 'DAMON ATTORNEY AT LAW' business card and torn red STRAWBERRY ENERGY GEL pouch cleanly legible.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling, Damon Vance, dropping card, blurry card text, waving hands, morphed letters, smiling, grinning, teeth smile",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M22_REACT_sal_take",
@@ -285,7 +316,8 @@
     "speaker_side": "right",
     "seed": 8821,
     "ltx_prompt": "Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Confused disgusted Sal keeps lips closed staring down at crisp DAMON card and red STRAWBERRY ENERGY GEL pouch in gloved fingers.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, open mouth, talking, smiling, gel disappearing"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, open mouth, talking, smiling, gel disappearing",
+    "force": false
   },
   {
     "shot_id": "M13b_D06b",
@@ -301,7 +333,7 @@
     "seed": 8872,
     "ltx_prompt": "Strictly locked static handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot anchored over Sal's blurred shoulder right. Fixed camera distance, zero zoom or pan. Calm steady empty-handed Damon on left keeps his head and torso steady through the final frame with zero lunge while speaking clearly from frame one with crisp lip articulation.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling, holding card, holding gel, sudden head jerk, lunging forward",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M14_S06",
@@ -316,7 +348,8 @@
     "speaker_side": "right",
     "seed": 8823,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 4:50 a.m. foggy Port of Newark dockside OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Irritated Sal scoffs sharply speaking right from frame one.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
+    "force": false
   },
   {
     "shot_id": "M15_ACT_exit",
@@ -331,7 +364,8 @@
     "speaker_side": "center",
     "seed": 8824,
     "ltx_prompt": "Handheld Sony ZV-E1 35mm f/1.8 4:50 a.m. foggy Port of Newark dockside documentary shot with natural subtle operator breathing. Wet concrete dock alley looking past white copper-wire van left and Sal right as calm empty-handed Damon walks straight forward toward camera with silent closed lips.",
-    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, talking, smiling, sliding feet"
+    "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, talking, smiling, sliding feet",
+    "force": false
   },
   {
     "shot_id": "M16_D07",
@@ -347,6 +381,6 @@
     "seed": 8892,
     "ltx_prompt": "Fixed camera distance, zero zoom, zero push-in, zero walking forward. Opens mouth clearly from frame one speaking aloud with crisp active jaw and lip articulation: 'Strong upper-body wattage with the bolt cutters. Terrible transition discipline. Left him one gel.' Handheld Sony ZV-E1 35mm f/1.8 4:50 a.m. foggy Port of Newark dockside close documentary shot. Unsmiling deadpan Damon stands completely still chest-up center-left facing straight into camera while van and Sal stay steady behind.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling, morphing van, walking closer",
-    "force": true
+    "force": false
   }
 ]
