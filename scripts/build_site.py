@@ -372,6 +372,32 @@ FILMS = [
             {"shot": "M16_D07 — Damon Closing Line + Official End Card", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "'She charged me for the consultation. Honestly, fair.' Seamless outdoor ambience into official animated series end card.", "revisions": "v5 Hardened | M16 LSE-C 6.82 off +0f · Official Animated End Card PASS"},
         ],
     },
+    {
+        "slug": "13_damons_last_chance_ep07",
+        "num": "13",
+        "title": "Damon's Last Chance — Ep 7: Aero Position",
+        "subtitle": "16:9 Lower Wacker Rain Documentary · Chicago, IL · Starring Damon & Trey",
+        "status": "4K & 1080p Ready",
+        "status_cls": "done",
+        "mp4": "films/13_damons_last_chance_ep07_1080p.mp4",
+        "youtube_4k_url": "https://github.com/jackspam/nomad-cinema-parodies/releases/download/dlc-ep07/Damons_Last_Chance_Ep07_Aero_Position_4K.mp4",
+        "prep_time": "Locked-Distance Lower Wacker Rain OTS Stills (Silver Prius JP 0196S + DAMON Attorney Card) + Official Animated End Card + Chicago CTA/Rain/Puddle Foley (-14.0 LUFS)",
+        "render_time": "28/28 Hardened v4 Clips PASS · +0.150s In-Cut Sync Fix (17/18 Cuts Aligned +0f/-1f/-2f, LSE-C up to 9.16) · Validated 8-Step Distilled Speedup on Final Trey Takes",
+        "audit": [
+            {"shot": "M01a_D01a1 & M01b_ACT_follow — Cold Open & Rain Approach (8.6s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "2:15 AM off Lower Wacker beside silver Prius JP 0196S as Trey clears the rear O2 flange in 11s.", "revisions": "v4 Hardened | M01a In-Cut SyncNet PASS: LSE-C 6.44 off +0f · Puddle Step Foley"},
+            {"shot": "M02_ACT_approach & M03_R01 — Approach & Shotgun Mic Confrontation (11.9s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Trey spots Damon walking up with shotgun mic and red Sawzall in hand.", "revisions": "v4 Hardened | M03 In-Cut SyncNet PASS: LSE-C 8.53 off +0f"},
+            {"shot": "M04a/M20/M04b — 49 Subscribers & Under-Car Posture", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon clarifies he has 49 subscribers and asks about Trey's posture under the Prius.", "revisions": "v4 Hardened | M04a LSE-C 6.50 off +0f · M04b LSE-C 4.68 off +0f"},
+            {"shot": "M05a/M21/M05b — Reciprocating Saw Reveal", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Trey holds up the reciprocating saw while Damon deadpans silently.", "revisions": "v4 Hardened | M05a off +0f · M05b In-Cut SyncNet PASS: LSE-C 8.80 off +0f"},
+            {"shot": "M06a/M22/M06b — Wrist Stability & Lumbar Foam Rolling", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon praises cutting wrist stability and asks if Trey foam rolls after a lift.", "revisions": "v4 Hardened | M06b In-Cut SyncNet PASS: LSE-C 4.65 off +0f"},
+            {"shot": "M07_R03 & M08_D04 — Loop Prius Theft vs. Cook County Warrants", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Trey incredulously questions Damon; Damon offers Monday 9 a.m. Cook County warrant defense & aero coaching.", "revisions": "8-Step Distilled Re-Roll | M07 Clean Foreground & Acting PASS · M08 LSE-C 5.33 off +0f"},
+            {"shot": "M09_R04 & M23 — 400m Hurdles at Morgan Park (7.3s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Trey admits he ran 400 hurdles at Morgan Park before two bench warrants killed his license.", "revisions": "8-Step Distilled Re-Roll | M09 In-Cut SyncNet PASS: LSE-C 5.11 off +0f"},
+            {"shot": "M10a/M24/M10b — 4 Watts Per Kilo Anaerobic Engine", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon calculates Trey's power output in aero bars across 0.58s Trey reaction insert.", "revisions": "v4 Hardened | M10a LSE-C 6.87 off +0f · M10b LSE-C 4.71 off +1f"},
+            {"shot": "M11_R05 & M12_ACT_sawzall — Puddle Snap & Camera Recoil (8.3s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Trey snaps over sharing track times in a puddle and lunges at the lens while holding the red Sawzall low.", "revisions": "8-Step Distilled Re-Roll | M11 In-Cut SyncNet PASS: LSE-C 9.16 off +0f · M12 Recoil PASS"},
+            {"shot": "M13a/M25/M13b — DAMON Attorney Card & 5:30 AM Intervals", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Damon holds out clean DAMON / ATTORNEY AT LAW card in one hand and schedules Tuesday 5:30 a.m. dry-jersey intervals.", "revisions": "v4 Hardened | M13a LSE-C 5.88 off +0f · M13b off +0f"},
+            {"shot": "M14_R06 & M15_ACT_exit — Trey Walks Off Past Distant Siren (7.8s)", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "Trey walks off down Lower Wacker with puddle footstep foley and distant CPD siren.", "revisions": "v4 Hardened | M14 off -1f · Exit Step Foley PASS"},
+            {"shot": "M16_D07 — Elite Pit Crew Closing + Official End Card", "quality": 10, "physics": 10, "similarity": 10, "lipsync": 10, "notes": "'Twelve seconds flat with a cordless saw. Elite pit crew potential.' Seamless cut into official animated end card.", "revisions": "v4 Hardened | M16 LSE-C 4.69 off +0f · Official Animated End Card PASS"},
+        ],
+    },
 ]
 
 CSS = """
