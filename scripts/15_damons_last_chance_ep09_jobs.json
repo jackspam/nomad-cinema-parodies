@@ -13,7 +13,7 @@
     "seed": 9101,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame zero speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 35mm f/1.8 overcast Downtown LA alley documentary shot. Bald deadpan Damon chest-up foreground left stays firmly planted speaking cleanly straight into camera from frame zero. Forty-five feet back down the alley beside the open silver cargo van, tiny Rico in pink beanie stays turned away hunched checking the black duffel bag completely oblivious.",
     "negative_prompt": "vibrating, jittering, shivering, zoom-in, push-in, camera creeping closer, Rico staring at camera, Rico idle close behind Damon, closed mouth at start, smiling",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M02_ACT_observe",
@@ -29,7 +29,7 @@
     "seed": 9102,
     "ltx_prompt": "Telephoto 85mm candid overcast Downtown LA alley B-roll with ZERO Damon in frame. Solo Rico in bright pink beanie, yellow cycling glasses, and burgundy velvet tracksuit leans by the open silver cargo van door checking a black tactical duffel and gripping his police scanner with blue slushie beside him, glancing warily down the alley toward the armored truck with lips pressed shut, completely oblivious to camera.",
     "negative_prompt": "vibrating, jittering, shivering, Damon appearing, looking into lens, walking toward camera, open mouth, talking, smiling, zoom-in",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M01b_ACT_follow",
@@ -45,7 +45,7 @@
     "seed": 9113,
     "ltx_prompt": "Smooth DJI gimbal 35mm waist-up overcast LA alley tracking shot framed strictly from Damon's hips up with zero Damon feet visible. Tracks calmly behind Damon's navy USA shoulder walking three steady forward strides down the concrete alley toward the silver cargo van and Rico ahead.",
     "negative_prompt": "Damon feet, shoes, hovering, floating, gliding, walking past Rico, open mouth, talking, vibrating, jittering, shivering, snap cut, subtitles",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M01c_ACT_arrive",
@@ -59,7 +59,7 @@
     "ltx_length": 73,
     "speaker_side": "center",
     "seed": 9114,
-    "force": true,
+    "force": false,
     "ltx_prompt": "Active handheld Sony ZV-E1 50mm overcast LA alley documentary OTS with natural subtle operator breathing behind Damon's blurred head and USA shoulder screen-left (NO feet in frame). Damon settles to a calm stop facing Rico five feet away beside the open silver cargo van as startled Rico shifts his grip on his police scanner and blue slushie cup, staring suspiciously at Damon with lips pressed shut.",
     "negative_prompt": "walking past Rico, Damon overshooting, Damon colliding into Rico, feet, shoes, hovering, open mouth, talking, smiling, vibrating, jittering, shivering, tripod static freeze, frozen dead background, frozen statue, walking past"
   },
@@ -69,15 +69,15 @@
     "out_prefix": "ep9_v4_M03a_R01a",
     "start_image": "k04_camB_guest_cu.png",
     "guides": [],
-    "s1_img_strength": 0.76,
+    "s1_img_strength": 0.72,
     "audio": "vo/R01a_48k.wav",
     "silent_on_camera": false,
     "ltx_length": 129,
     "speaker_side": "right",
-    "seed": 9004,
-    "ltx_prompt": "Strictly locked static handheld OTS framing anchored behind Damon's completely stationary left shoulder, zero camera creep or forward push-in. Damon stands planted and motionless screen-left. Opens mouth clearly from frame zero speaking aloud with crisp jaw and lip articulation. Over Damon's blurred shoulder left. Tight close-up of Rico in pink knit beanie, yellow-tinted cycling glasses and burgundy velvet tracksuit holding a half-empty blue slushie cup, speaking urgently from frame zero.",
+    "seed": 9304,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Panicked hyped-up heist driver Rico screams frantically from frame zero with fast dynamic mouth movement, crisp lip closure on consonants, wild wide-eyed adrenaline, Downtown LA noon alley.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, Damon walking forward, Damon stepping into Rico, bumping into Rico, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M20_REACT_damon_01",
@@ -104,12 +104,12 @@
     "s1_img_strength": 0.72,
     "audio": "vo/R01b_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 137,
+    "ltx_length": 121,
     "speaker_side": "right",
-    "seed": 8906,
-    "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 overcast Downtown LA alley OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Panicked Rico speaks urgently from frame one.",
+    "seed": 9206,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Panicked hyped-up heist driver Rico screams frantically from frame zero with fast dynamic mouth movement, crisp lip closure on consonants, wild wide-eyed adrenaline, Downtown LA noon alley.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M04_D02",
@@ -138,10 +138,10 @@
     "silent_on_camera": false,
     "ltx_length": 161,
     "speaker_side": "right",
-    "seed": 8909,
-    "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Handheld Sony ZV-E1 50mm f/1.8 overcast Downtown LA alley OTS documentary shot with natural subtle operator breathing. Over Damon's blurred shoulder left. Stunned Rico explodes impatiently from frame one with crisp lip sync.",
+    "seed": 9209,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Panicked hyped-up heist driver Rico screams frantically from frame zero with fast dynamic mouth movement, crisp lip closure on consonants, wild wide-eyed adrenaline, Downtown LA noon alley.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M06_D031",
@@ -181,15 +181,15 @@
     "out_prefix": "ep9_v4_M07_R03",
     "start_image": "k04_camB_guest_cu.png",
     "guides": [],
-    "s1_img_strength": 0.76,
+    "s1_img_strength": 0.72,
     "audio": "vo/R03_48k.wav",
     "silent_on_camera": false,
     "ltx_length": 153,
     "speaker_side": "right",
-    "seed": 9012,
-    "ltx_prompt": "Strictly locked static handheld OTS framing anchored behind Damon's stationary shoulder screen-left, zero zoom-in or push-in, fixed camera distance. Rico keeps feet planted and head centered steadily inside screen-right while speaking loudly from frame zero with crisp jaw and lip articulation, flicking only his eyes briefly toward the sky without lunging forward. Over Damon's blurred shoulder left. Frantic Rico in pink beanie and yellow glasses speaking crisply from frame zero.",
+    "seed": 9312,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Panicked hyped-up heist driver Rico screams frantically from frame zero with fast dynamic mouth movement, crisp lip closure on consonants, wild wide-eyed adrenaline, Downtown LA noon alley.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, lunging forward, stepping out of frame, ducking away, head whip, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M08a_D04a",
@@ -245,15 +245,15 @@
     "out_prefix": "ep9_v4_M09_R04",
     "start_image": "k04_camB_guest_cu.png",
     "guides": [],
-    "s1_img_strength": 0.76,
+    "s1_img_strength": 0.72,
     "audio": "vo/R04_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 137,
+    "ltx_length": 145,
     "speaker_side": "right",
-    "seed": 9016,
-    "ltx_prompt": "Strictly locked static handheld OTS framing anchored behind Damon's stationary shoulder screen-left, zero zoom-in or push-in, fixed camera distance. Rico keeps feet planted and upper body centered steadily screen-right inside frame, clutching his police scanner steady at waist height while shouting loudly from frame zero with crisp jaw and lip articulation. Over Damon's blurred shoulder left.",
+    "seed": 9316,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Panicked hyped-up heist driver Rico screams frantically from frame zero with fast dynamic mouth movement, crisp lip closure on consonants, wild wide-eyed adrenaline, Downtown LA noon alley.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, lunging forward, leaning out of frame, ducking out of frame, head whip, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M13a_D05a",
@@ -309,15 +309,15 @@
     "out_prefix": "ep9_v4_M14_R05",
     "start_image": "k04_camB_guest_cu.png",
     "guides": [],
-    "s1_img_strength": 0.76,
+    "s1_img_strength": 0.72,
     "audio": "vo/R05_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 121,
+    "ltx_length": 129,
     "speaker_side": "right",
-    "seed": 9020,
-    "ltx_prompt": "Strictly locked static handheld OTS framing anchored behind Damon's stationary shoulder screen-left, zero zoom-in, zero push-in, fixed camera focal distance throughout the entire shot. Rico stays the exact same frame size screen-right holding his blue slushie cup while shouting disbelief loudly from frame zero with crisp jaw and lip articulation. Over Damon's blurred shoulder left.",
+    "seed": 9320,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Panicked hyped-up heist driver Rico screams frantically from frame zero with fast dynamic mouth movement, crisp lip closure on consonants, wild wide-eyed adrenaline, Downtown LA noon alley.",
     "negative_prompt": "vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, zoom-in, push-in, camera creeping closer, character growing larger, lunging forward, leaning out of frame, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, smiling",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M15_ACT_exit",

@@ -13,7 +13,7 @@
     "seed": 9601,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame zero speaking aloud with crisp jaw and lip articulation. Active handheld Sony ZV-E1 35mm f/2.0 rainy 2:15 AM Lower Wacker documentary shot. On screen-left in pouring rain, bald Damon stands planted speaking straight into camera cleanly from frame zero. Forty-five feet back in soft focus behind him beside silver Prius JP 0196S's rear wheel, tiny crouched Trey stays turned away working low with the Sawzall, completely oblivious.",
     "negative_prompt": "zoom-in, push-in, camera creeping closer, closed mouth, silent start, smiling, smirking, blinking freeze, standing idle near Damon, Trey facing camera, tripod static freeze, vibrating, jittering, shivering",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M01b_ACT_observe",
@@ -29,7 +29,7 @@
     "seed": 9602,
     "ltx_prompt": "Telephoto 85mm candid pouring-rain night Lower Wacker B-roll with ZERO Damon in frame. Trey alone in dark soaked charcoal rain hood stays crouched right beside the rear passenger wheel of silver Prius JP 0196S examining the undercarriage with his cordless Sawzall, lips firmly shut, glancing side-eyed only at the car wheel. Zero walking forward, stays beside car.",
     "negative_prompt": "Damon, blue USA shirt, walking toward camera, leaving car, approaching lens, standing up to walk away, open mouth, talking lips, teeth, vibrating, jittering, shivering, morphing wheel, morphing license plate",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M02a_ACT_approach",
@@ -43,7 +43,7 @@
     "ltx_length": 73,
     "speaker_side": "center",
     "seed": 9613,
-    "force": true,
+    "force": false,
     "ltx_prompt": "Smooth DJI gimbal 35mm waist-up pouring-rain sidewalk tracking shot framed strictly from Damon's hips up with zero Damon feet visible. Camera tracks cleanly behind Damon's navy USA shoulder walking three steady forward strides down the rainy Lower Wacker sidewalk toward the silver Prius and Trey ahead, natural gentle shoulder stride.",
     "negative_prompt": "feet, shoes, hovering, floating, gliding without bob, walking past Trey, open mouth, talking, warped limbs, vibrating, jittering, shivering, snap cut, subtitles"
   },
@@ -59,7 +59,7 @@
     "ltx_length": 73,
     "speaker_side": "center",
     "seed": 9614,
-    "force": true,
+    "force": false,
     "ltx_prompt": "Active handheld Sony ZV-E1 50mm pouring-rain night documentary OTS with natural subtle operator breathing behind Damon's wet navy USA shoulder screen-left (NO feet in frame). Damon settles to a calm stop facing Trey five feet away against the concrete viaduct wall as wary Trey shifts weight, blinks away raindrops, and grips the red Sawzall low with lips firmly shut.",
     "negative_prompt": "walking past Trey, Damon overshooting, Damon leaving frame, feet, shoes, hovering, open mouth, talking, smiling, swinging saw at camera, vibrating, jittering, shivering, tripod static freeze, frozen dead background, frozen statue, walking past"
   },
@@ -69,15 +69,15 @@
     "out_prefix": "ep7_v4_M03_R01",
     "start_image": "k03_camB_trey_cu_v4.png",
     "guides": [],
-    "s1_img_strength": 0.78,
+    "s1_img_strength": 0.72,
     "audio": "vo/R01_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 161,
+    "ltx_length": 129,
     "speaker_side": "right",
-    "seed": 9104,
-    "ltx_prompt": "Handheld Sony ZV-E1 50mm f/1.8 pouring-rain night street documentary OTS footage with natural subtle handheld operator breathing and calm organic human posture under overhead concrete underpass LEDs and amber streetlights. Blurred wet navy USA shoulder and glasses temple of Damon anchored on screen-left facing away. Wary Trey on screen-right in soaked charcoal rain hood furls his brow suspiciously in the rain and opens his mouth immediately from frame one speaking with active jaw and lip articulation: 'Hey\u2014whoa, bro! What is that, a shotgun mic? Keep walking, man, I'm working here.' Rainwater glistens on skin, zero grin. Single continuous shot.",
+    "seed": 9404,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Paranoid wired Trey scowls furiously and barks fast from frame zero with dynamic jaw opening and crisp lip closure on every syllable, intense eyes, agitated defensive energy, Lower Wacker rain night.",
     "negative_prompt": "zoom-in, camera pushing closer, lens zooming in, scale growing, camera forward motion, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, frozen lips, silent face, smiling, smirking, vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M04a_D02a",
@@ -136,12 +136,12 @@
     "s1_img_strength": 0.72,
     "audio": "vo_split/R021_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 121,
+    "ltx_length": 89,
     "speaker_side": "right",
-    "seed": 9504,
-    "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Locked handheld Sony ZV-E1 50mm f/1.8 pouring-rain night street documentary OTS footage anchored behind Damon's completely bald clean-shaven head, wet navy USA shoulder, and glasses temple on screen-left facing strictly away. Trey furls his brow in wet disbelief speaking clearly right from frame one with crisp active jaw and lip articulation matching every syllable: 'Subscribers? Wait, what are you talking about my posture?' Foreground Damon stays completely silent facing away. Single continuous shot.",
+    "seed": 9804,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Paranoid wired Trey scowls furiously and barks fast from frame zero with dynamic jaw opening and crisp lip closure on every syllable, intense eyes, agitated defensive energy, Lower Wacker rain night.",
     "negative_prompt": "zoom-in, camera pushing closer, lens zooming in, scale growing, camera forward motion, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, frozen lips, silent face, smiling, smirking, vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, foreground person talking, hair on bald foreground head, grey hair, blonde hair, wig, stray hair strands",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M21_REACT_damon_01",
@@ -165,15 +165,15 @@
     "out_prefix": "ep7_v4_M05b_R02b",
     "start_image": "k03_trey_saw_v4.png",
     "guides": [],
-    "s1_img_strength": 0.76,
+    "s1_img_strength": 0.72,
     "audio": "vo_split/R022_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 81,
+    "ltx_length": 65,
     "speaker_side": "right",
-    "seed": 9410,
-    "ltx_prompt": "Locked handheld Sony ZV-E1 50mm f/1.8 pouring-rain night street documentary OTS footage anchored behind Damon's blurred wet navy USA shoulder and back of glasses temple on screen-left facing strictly away. Fixed camera distance with zero zoom, pan, or push-in. Trey keeps his cordless reciprocating saw steady in his right hand down at hip level and asks sharply in natural conversational tone: 'You see this reciprocating saw in my hand?' Natural conversational speech with subtle realistic lip and jaw articulation matching his exact spoken cadence, zero shouting or exaggerated wide-open mouth, foreground shoulder stays completely silent facing away. Single continuous shot.",
+    "seed": 9710,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Paranoid wired Trey scowls furiously and barks fast from frame zero with dynamic jaw opening and crisp lip closure on every syllable, intense eyes, agitated defensive energy, Lower Wacker rain night.",
     "negative_prompt": "zoom-in, camera pushing closer, lens zooming in, scale growing, camera forward motion, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, frozen lips, silent face, smiling, smirking, vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, shouting, screaming, exaggerated wide mouth, gaping jaw, foreground person talking",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M06a_D03a",
@@ -232,12 +232,12 @@
     "s1_img_strength": 0.72,
     "audio": "vo/R03_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 169,
+    "ltx_length": 145,
     "speaker_side": "right",
-    "seed": 9506,
-    "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation on every syllable. Locked handheld Sony ZV-E1 50mm f/1.8 pouring-rain night street documentary OTS footage anchored behind Damon's completely bald clean-shaven head, wet navy USA shoulder, and glasses temple on screen-left facing strictly away. Annoyed Trey squints through pouring rain speaking sharply right from frame one with active jaw and lip articulation: 'Foam roll? Bro, I just cut a converter off a Prius in the middle of the Loop\u2014who the hell are you?' Foreground Damon stays completely silent facing away. Single continuous shot.",
+    "seed": 9806,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Paranoid wired Trey scowls furiously and barks fast from frame zero with dynamic jaw opening and crisp lip closure on every syllable, intense eyes, agitated defensive energy, Lower Wacker rain night.",
     "negative_prompt": "zoom-in, camera pushing closer, lens zooming in, scale growing, camera forward motion, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, frozen lips, silent face, smiling, smirking, vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, foreground person talking, hair on bald foreground head, grey hair, blonde hair, wig, stray hair strands",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M08_D04",
@@ -264,12 +264,12 @@
     "s1_img_strength": 0.72,
     "audio": "vo/R04_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 177,
+    "ltx_length": 153,
     "speaker_side": "right",
-    "seed": 9452,
-    "ltx_prompt": "Locked handheld Sony ZV-E1 50mm f/1.8 pouring-rain night street documentary OTS footage anchored behind Damon's completely bald clean-shaven head, wet navy USA shoulder, and glasses temple on screen-left facing strictly away. Fixed camera distance with zero zoom, pan, or push-in. Trey lets his guard down slightly blinking rain away and speaks conversationally: 'Look... I ran four-hundred hurdles at Morgan Park, okay? Before two bench warrants killed my license.' Natural conversational speech with subtle realistic lip and jaw articulation matching his exact spoken cadence, zero shouting or exaggerated wide-open mouth, foreground shoulder stays completely silent facing away. Single continuous shot.",
+    "seed": 9752,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Paranoid wired Trey scowls furiously and barks fast from frame zero with dynamic jaw opening and crisp lip closure on every syllable, intense eyes, agitated defensive energy, Lower Wacker rain night.",
     "negative_prompt": "zoom-in, camera pushing closer, lens zooming in, scale growing, camera forward motion, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, frozen lips, silent face, smiling, smirking, vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, shouting, screaming, exaggerated wide mouth, gaping jaw, foreground person talking, hair on bald foreground head, grey hair, blonde hair, wig, stray hair strands",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M23_REACT_damon_02",
@@ -341,15 +341,15 @@
     "out_prefix": "ep7_v4_M11_R05",
     "start_image": "k03_trey_speaking_v4.png",
     "guides": [],
-    "s1_img_strength": 0.72,
+    "s1_img_strength": 0.68,
     "audio": "vo/R05_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 161,
+    "ltx_length": 137,
     "speaker_side": "right",
-    "seed": 9453,
-    "ltx_prompt": "Locked handheld Sony ZV-E1 50mm f/1.8 pouring-rain night street documentary OTS footage anchored behind Damon's completely bald clean-shaven head, wet navy USA shoulder, and glasses temple on screen-left facing strictly away. Fixed camera distance with zero zoom, pan, or push-in. Trey snaps irritably in the pouring rain speaking at normal street volume: 'Wait\u2014why the fuck am I telling you my track times in a puddle? Back that camera off right now.' Natural conversational speech with subtle realistic lip and jaw articulation matching his exact spoken cadence, zero shouting or exaggerated wide-open mouth, foreground shoulder stays completely silent facing away. Single continuous shot.",
+    "seed": 9511,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, zero zoom-in. Actor opens mouth IMMEDIATELY on frame 0 speaking dynamically syllable by syllable with clear jaw movement and crisp lip closure, Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Paranoid wired Trey scowls furiously and barks fast from frame zero with dynamic jaw opening and crisp lip closure on every syllable, intense eyes, agitated defensive energy, Lower Wacker rain night.",
     "negative_prompt": "zoom-in, camera pushing closer, lens zooming in, scale growing, camera forward motion, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, frozen lips, silent face, smiling, smirking, vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, shouting, screaming, exaggerated wide mouth, gaping jaw, foreground person talking, hair on bald foreground head, grey hair, blonde hair, wig, stray hair strands",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M12_ACT_sawzall",
@@ -365,7 +365,7 @@
     "seed": 9622,
     "ltx_prompt": "Handheld Sony ZV-E1 50mm f/1.8 pouring-rain night documentary OTS over Damon's blurred navy shoulder screen-left. Standing upright and planted against the wet concrete viaduct wall, agitated Trey shakes his head once and thrusts one empty palm forward in a crisp 'back off / leave me alone' gesture while keeping the red Sawzall low out of frame and lips firmly pressed shut. Zero crouching, zero lunging.",
     "negative_prompt": "crouching down, lunging, squatting, karate pose, falling, zoom-in, camera pushing closer, open mouth, talking, smiling, vibrating, jittering, shivering, rapid micro-shake",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M13a_D06a",
@@ -413,7 +413,7 @@
     "seed": 9607,
     "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame zero speaking aloud with crisp jaw and lip articulation. Reverse Cam-A Sony ZV-E1 50mm f/1.8 pouring-rain OTS over Trey's blurred charcoal hood screen-right. Empty-handed deadpan Damon screen-left keeps both hands down out of frame with a calm neutral unsmiling face speaking crisply from frame zero: 'Tuesday five-thirty a.m. intervals. Bring a dry jersey.'",
     "negative_prompt": "business card, white card, holding card, paper in hand, waving hand, smiling, smirking, grinning, closed mouth at start, zoom-in, push-in, vibrating, jittering, shivering",
-    "force": true
+    "force": false
   },
   {
     "shot_id": "M14_R06",
@@ -424,12 +424,12 @@
     "s1_img_strength": 0.72,
     "audio": "vo/R06_48k.wav",
     "silent_on_camera": false,
-    "ltx_length": 105,
+    "ltx_length": 89,
     "speaker_side": "right",
-    "seed": 9508,
-    "ltx_prompt": "Fixed camera distance, zero zoom or pan. Opens mouth clearly from frame one speaking aloud with crisp jaw and lip articulation. Locked handheld Sony ZV-E1 50mm f/1.8 pouring-rain night street documentary OTS footage anchored behind Damon's completely bald clean-shaven head, wet navy USA shoulder, and glasses temple on screen-left facing strictly away. Disbelieving Trey snaps sharply right from frame one with clear energetic jaw and lip articulation on every syllable: 'Man, you are sick in the head\u2014don't follow me!' Zero grin, single continuous shot.",
+    "seed": 9808,
+    "ltx_prompt": "Strictly locked static handheld OTS framing, fixed camera distance, zero zoom-in. Paranoid wired Trey scowls furiously and barks fast from frame zero with dynamic jaw opening and crisp lip closure on every syllable, intense eyes, agitated defensive energy, Lower Wacker rain night.",
     "negative_prompt": "zoom-in, camera pushing closer, lens zooming in, scale growing, camera forward motion, tripod static freeze, frozen dead background, morphing body scale, warped limbs, rubbery face, studio softbox lighting, plastic HDR skin, snap cut, scene cut, subtitles, watermarks, closed mouth, frozen lips, silent face, smiling, smirking, vibrating, jittering, shivering, buzzing edges, rapid micro-shake, frame flicker, foreground person talking, hair on bald foreground head, grey hair, blonde hair, wig, stray hair strands",
-    "force": false
+    "force": true
   },
   {
     "shot_id": "M15_ACT_exit",
